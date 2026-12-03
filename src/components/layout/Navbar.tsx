@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { label: 'About', hash: '#about' },
   { label: 'Projects', hash: '#projects' },
   { label: 'Experience', hash: '#experience' },
-  { label: 'Beyond', hash: '#beyond' },
   { label: 'Contact', hash: '#contact' },
 ];
 
@@ -18,7 +17,7 @@ export function Navbar() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 16);
+    const onScroll = () => setScrolled(window.scrollY > 12);
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -53,7 +52,7 @@ export function Navbar() {
       className={`sticky top-0 z-40 w-full transition-colors duration-200 ${
         scrolled
           ? 'border-b border-border bg-canvas/95 backdrop-blur-sm'
-          : 'border-b border-transparent bg-canvas/90'
+          : 'border-b border-transparent bg-canvas'
       }`}
     >
       <div className="editorial-container flex h-16 items-center justify-between">
@@ -64,14 +63,9 @@ export function Navbar() {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           }}
-          className="group inline-flex items-baseline gap-2.5 text-ink no-underline"
+          className="font-serif text-lg font-medium tracking-tight text-ink transition-colors hover:text-accent"
         >
-          <span className="font-serif text-lg font-medium tracking-tight text-ink">
-            {PROFILE.shortName}
-          </span>
-          <span className="hidden font-mono text-[11px] uppercase tracking-wider text-ink-muted sm:inline">
-            AI Engineer
-          </span>
+          {PROFILE.name}
         </Link>
 
         {/* Desktop Nav */}
@@ -81,7 +75,7 @@ export function Navbar() {
               key={item.hash}
               type="button"
               onClick={() => handleNavClick(item.hash)}
-              className="cursor-pointer text-sm font-medium text-ink-secondary transition-colors hover:text-ink"
+              className="cursor-pointer text-sm text-ink-secondary transition-colors hover:text-ink"
             >
               {item.label}
             </button>
@@ -89,9 +83,9 @@ export function Navbar() {
           <a
             href={PROFILE.resumePath}
             download={PROFILE.resumeFilename}
-            className="inline-flex items-center gap-1.5 rounded-sm bg-accent px-3.5 py-2 text-xs font-medium tracking-wide text-canvas transition-colors hover:bg-accent-hover"
+            className="inline-flex items-center gap-1.5 rounded-sm border border-border-strong px-3.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-ink hover:bg-subtle/60"
           >
-            <ArrowDownToLine className="h-3.5 w-3.5" aria-hidden="true" />
+            <ArrowDownToLine className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
             <span>Resume</span>
           </a>
         </nav>
