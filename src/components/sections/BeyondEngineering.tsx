@@ -8,19 +8,19 @@ export function BeyondEngineering() {
       className="section-spacing border-t border-border"
     >
       <div className="editorial-container">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-5">
             <p className="text-xs font-medium tracking-wide text-accent">Beyond Engineering</p>
             <h2
               id="beyond-heading"
-              className="mt-2 font-serif text-3xl font-normal tracking-tight text-ink sm:text-[2.25rem]"
+              className="mt-2 font-serif text-3xl leading-[1.15] font-normal tracking-tight text-ink sm:text-[2.25rem]"
             >
               {LEADERSHIP.role}
             </h2>
-            <p className="mt-1 text-sm font-medium text-ink-secondary">
+            <p className="mt-2 text-sm text-ink-secondary">
               {LEADERSHIP.organization} · <span className="font-mono text-xs">{LEADERSHIP.period}</span>
             </p>
-            <p className="mt-4 max-w-[50ch] text-base leading-relaxed text-ink-secondary">
+            <p className="mt-4 max-w-[48ch] text-base leading-[1.75] text-ink-secondary">
               {LEADERSHIP.summary}
             </p>
           </div>
@@ -37,9 +37,12 @@ export function BeyondEngineering() {
               ))}
             </dl>
 
-            <ul className="space-y-2.5 border-l-2 border-border pl-4 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+            <ul className="space-y-2.5 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
               {LEADERSHIP.highlights.map((highlight) => (
-                <li key={highlight}>{highlight}</li>
+                <li key={highlight} className="flex gap-3">
+                  <span className="text-ink-muted" aria-hidden="true">—</span>
+                  <span>{highlight}</span>
+                </li>
               ))}
             </ul>
           </div>

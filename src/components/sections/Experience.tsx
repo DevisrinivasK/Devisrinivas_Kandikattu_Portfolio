@@ -8,7 +8,7 @@ export function Experience() {
       className="section-spacing border-t border-border"
     >
       <div className="editorial-container">
-        <div className="mb-10">
+        <div className="mb-12">
           <p className="text-xs font-medium tracking-wide text-accent">Career &amp; Credentials</p>
           <h2
             id="experience-heading"
@@ -18,7 +18,7 @@ export function Experience() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Professional Experience */}
           <div className="lg:col-span-7">
             <div className="border-t border-border-strong pt-5">
@@ -33,20 +33,23 @@ export function Experience() {
                 {EXPERIENCE.company} · {EXPERIENCE.location}
               </p>
 
-              <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-ink-secondary">
+              <p className="mt-4 max-w-[58ch] text-base leading-[1.75] text-ink-secondary">
                 {EXPERIENCE.summary}
               </p>
 
-              <ul className="mt-5 space-y-3 border-l-2 border-accent/40 pl-4 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+              <ul className="mt-5 space-y-3 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
                 {EXPERIENCE.highlights.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item} className="flex gap-3">
+                    <span className="text-ink-muted" aria-hidden="true">—</span>
+                    <span>{item}</span>
+                  </li>
                 ))}
               </ul>
             </div>
           </div>
 
           {/* Education & Certifications */}
-          <div className="space-y-8 lg:col-span-5">
+          <div className="space-y-9 lg:col-span-5">
             <div className="border-t border-border-strong pt-5">
               <p className="text-xs font-semibold tracking-wide text-ink-muted">Education</p>
               <h3 className="mt-2 font-serif text-xl font-normal text-ink">

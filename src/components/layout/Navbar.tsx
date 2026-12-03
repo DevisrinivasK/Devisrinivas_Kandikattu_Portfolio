@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { ArrowDownToLine, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { PROFILE } from '../../data/portfolio';
 
 const NAV_LINKS = [
@@ -63,19 +63,19 @@ export function Navbar() {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           }}
-          className="font-serif text-lg font-medium tracking-tight text-ink transition-colors hover:text-accent"
+          className="font-serif text-[1.125rem] font-normal tracking-tight text-ink transition-colors hover:text-accent"
         >
           {PROFILE.name}
         </Link>
 
         {/* Desktop Nav */}
-        <nav aria-label="Primary navigation" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((item) => (
             <button
               key={item.hash}
               type="button"
               onClick={() => handleNavClick(item.hash)}
-              className="cursor-pointer text-sm text-ink-secondary transition-colors hover:text-ink"
+              className="cursor-pointer text-sm text-ink-secondary underline-offset-4 decoration-border-strong transition-colors hover:text-ink hover:underline"
             >
               {item.label}
             </button>
@@ -83,10 +83,9 @@ export function Navbar() {
           <a
             href={PROFILE.resumePath}
             download={PROFILE.resumeFilename}
-            className="inline-flex items-center gap-1.5 rounded-sm border border-border-strong px-3.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-ink hover:bg-subtle/60"
+            className="rounded-xs border border-border-strong px-3.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-ink hover:bg-subtle/60"
           >
-            <ArrowDownToLine className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
-            <span>Resume</span>
+            Resume
           </a>
         </nav>
 
@@ -97,7 +96,7 @@ export function Navbar() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-sm border border-border text-ink md:hidden"
+          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xs border border-border text-ink md:hidden"
         >
           {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
         </button>
@@ -124,10 +123,9 @@ export function Navbar() {
             <a
               href={PROFILE.resumePath}
               download={PROFILE.resumeFilename}
-              className="mt-4 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm bg-accent px-4 py-2.5 text-sm font-medium text-canvas transition-colors hover:bg-accent-hover"
+              className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-xs bg-accent px-4 py-2.5 text-sm font-medium text-canvas transition-colors hover:bg-accent-hover"
             >
-              <ArrowDownToLine className="h-4 w-4" aria-hidden="true" />
-              <span>Download Resume (PDF)</span>
+              Download Resume (PDF)
             </a>
           </div>
         </nav>

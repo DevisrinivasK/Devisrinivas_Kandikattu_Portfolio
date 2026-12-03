@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, Mail, Phone } from 'lucide-react';
+import { Check, Copy, Mail } from 'lucide-react';
 import { PROFILE } from '../../data/portfolio';
 
 export function Contact() {
@@ -19,28 +19,28 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="section-spacing border-t border-border bg-subtle/60"
+      className="section-spacing border-t border-border bg-subtle/50"
     >
       <div className="editorial-container">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
           <div className="lg:col-span-7">
             <p className="text-xs font-medium tracking-wide text-accent">Contact</p>
             <h2
               id="contact-heading"
-              className="mt-2 font-serif text-3xl leading-[1.15] font-normal tracking-tight text-ink sm:text-[2.5rem]"
+              className="mt-2 font-serif text-3xl leading-[1.12] font-normal tracking-tight text-ink sm:text-[2.65rem]"
             >
               Have an interesting problem to solve? Let&apos;s connect.
             </h2>
 
-            <p className="mt-4 max-w-[54ch] text-base leading-relaxed text-ink-secondary">
+            <p className="mt-4 max-w-[52ch] text-base leading-[1.75] text-ink-secondary">
               Open to conversations on Agentic AI, RAG retrieval systems, document intelligence,
               and AI-native software engineering.
             </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
+            <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-sm bg-accent px-5 py-2.5 text-sm font-medium text-canvas transition-colors hover:bg-accent-hover"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-xs bg-accent px-5 py-2.5 text-sm font-medium text-canvas transition-colors hover:bg-accent-hover"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
                 <span>Email Me</span>
@@ -49,7 +49,7 @@ export function Contact() {
               <button
                 type="button"
                 onClick={handleCopyEmail}
-                className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-sm border border-border-strong bg-surface px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink"
+                className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xs border border-border-strong bg-surface px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink"
               >
                 {copied ? (
                   <>
@@ -75,7 +75,7 @@ export function Contact() {
               <div className="text-xs text-ink-muted">Email</div>
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="mt-0.5 block break-all font-medium text-ink transition-colors hover:text-accent"
+                className="editorial-link mt-0.5 inline-block break-all font-medium text-ink"
               >
                 {PROFILE.email}
               </a>
@@ -85,10 +85,9 @@ export function Contact() {
               <div className="text-xs text-ink-muted">Phone</div>
               <a
                 href={PROFILE.phoneHref}
-                className="mt-0.5 inline-flex items-center gap-1.5 font-medium text-ink transition-colors hover:text-accent"
+                className="editorial-link mt-0.5 inline-block font-medium text-ink"
               >
-                <Phone className="h-3.5 w-3.5 text-ink-muted" aria-hidden="true" />
-                <span>{PROFILE.phone}</span>
+                {PROFILE.phone}
               </a>
             </div>
 
@@ -97,19 +96,17 @@ export function Contact() {
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-medium text-ink-secondary transition-colors hover:text-accent"
+                className="editorial-link font-medium text-ink-secondary"
               >
-                <span>LinkedIn</span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                LinkedIn
               </a>
               <a
                 href={PROFILE.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-medium text-ink-secondary transition-colors hover:text-accent"
+                className="editorial-link font-medium text-ink-secondary"
               >
-                <span>GitHub</span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                GitHub
               </a>
             </div>
           </div>

@@ -302,9 +302,9 @@ export const LEADERSHIP = {
   summary:
     'Led student technical initiatives, peer mentorship, and community operations for the campus IEEE Student Branch—transforming participation and member retention through structured onboarding and consistent technical programming.',
   metrics: [
-    { value: '~130 → 167', label: 'Student Membership Growth' },
-    { value: '10% → 70%', label: 'Membership Renewal Rate' },
-    { value: '15+ Events', label: 'Workshops, Hackathons & Talks (85%+ participation)' },
+    { value: '~130 → 167', label: 'Student members' },
+    { value: '10% → 70%', label: 'Membership renewal' },
+    { value: '15+', label: 'Technical events (85%+ participation)' },
   ],
   highlights: [
     'Contributed to growing student membership from approximately 130 to 167 members across the academic year.',
