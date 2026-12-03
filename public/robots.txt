@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devisrinivask.github.io/Devisrinivas_Kandikattu_Portfolio/sitemap.xml
