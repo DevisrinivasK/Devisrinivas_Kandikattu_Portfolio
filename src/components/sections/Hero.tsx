@@ -21,6 +21,9 @@ export function Hero() {
               <img
                 src={portraitImg}
                 alt="Portrait of Devisrinivas Kandikattu"
+                width={897}
+                height={882}
+                decoding="async"
                 className="h-14 w-14 shrink-0 rounded-xs object-cover object-top ring-1 ring-ink/10 lg:hidden"
               />
               <div>
@@ -99,6 +102,10 @@ export function Hero() {
                 <img
                   src={portraitImg}
                   alt="Portrait of Devisrinivas Kandikattu"
+                  width={897}
+                  height={882}
+                  decoding="async"
+                  fetchPriority="high"
                   className="h-full w-full object-cover object-top"
                 />
               </div>

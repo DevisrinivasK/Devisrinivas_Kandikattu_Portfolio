@@ -31,7 +31,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="56" y="104" textAnchor="middle" fill="#161615" fontSize="12" fontFamily="Inter, sans-serif" fontWeight="600">
               User Query
             </text>
-            <text x="56" y="120" textAnchor="middle" fill="#73706A" fontSize="10" fontFamily="JetBrains Mono, monospace">
+            <text x="56" y="120" textAnchor="middle" fill="#66625C" fontSize="10" fontFamily="JetBrains Mono, monospace">
               Banking CX
             </text>
 
@@ -53,7 +53,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="391" y="35" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
               Structured SQL
             </text>
-            <text x="391" y="51" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="391" y="51" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               50 Cust · 100 Acct · 300 Txn
             </text>
 
@@ -61,7 +61,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="391" y="104" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
               Policy Vector RAG
             </text>
-            <text x="391" y="120" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="391" y="120" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               25 Policy Documents
             </text>
 
@@ -69,7 +69,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="391" y="173" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
               Cases &amp; Service APIs
             </text>
-            <text x="391" y="189" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="391" y="189" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               24 Cases · CRM Context
             </text>
 
@@ -125,7 +125,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="64" y="83" textAnchor="middle" fill="#161615" fontSize="12" fontFamily="Inter, sans-serif" fontWeight="600">
               Proposal Docs
             </text>
-            <text x="64" y="99" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="64" y="99" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               Ingest &amp; Extract
             </text>
 
@@ -143,7 +143,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="235" y="124" textAnchor="middle" fill="#161615" fontSize="12" fontFamily="Inter, sans-serif" fontWeight="600">
               Embeddings &amp; RAG
             </text>
-            <text x="235" y="140" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="235" y="140" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               Vector Q&amp;A + Gaps
             </text>
 
@@ -164,7 +164,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="573" y="53" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
               Web Interface
             </text>
-            <text x="573" y="68" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="573" y="68" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               Review &amp; Q&amp;A
             </text>
 
@@ -172,7 +172,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
             <text x="573" y="115" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
               Harness Plugin
             </text>
-            <text x="573" y="130" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+            <text x="573" y="130" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
               Explored Bridge
             </text>
           </svg>
@@ -212,7 +212,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
           <text x="65" y="77" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
             Jira + Confluence
           </text>
-          <text x="65" y="95" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+          <text x="65" y="95" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
             Reqs &amp; Context
           </text>
 
@@ -238,7 +238,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
           <text x="405" y="90" textAnchor="middle" fill="#8A4B08" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
             Proposed / Exploring
           </text>
-          <text x="405" y="106" textAnchor="middle" fill="#73706A" fontSize="9" fontFamily="JetBrains Mono, monospace">
+          <text x="405" y="106" textAnchor="middle" fill="#66625C" fontSize="9" fontFamily="JetBrains Mono, monospace">
             Graph RAG Grounding
           </text>
 
@@ -248,7 +248,7 @@ export function ProjectDiagram({ slug }: ProjectDiagramProps) {
           <text x="571" y="72" textAnchor="middle" fill="#161615" fontSize="11.5" fontFamily="Inter, sans-serif" fontWeight="600">
             BDD &amp; Scripts
           </text>
-          <text x="571" y="90" textAnchor="middle" fill="#73706A" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+          <text x="571" y="90" textAnchor="middle" fill="#66625C" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
             Validate &amp; Run
           </text>
           <text x="571" y="106" textAnchor="middle" fill="#8A4B08" fontSize="9" fontFamily="JetBrains Mono, monospace">

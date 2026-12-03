@@ -15,6 +15,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+  const isProjectPage = location.pathname.startsWith('/projects/');
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -25,6 +26,15 @@ export function Navbar() {
   useEffect(() => {
     setMobileOpen(false);
   }, [location.pathname, location.hash]);
+
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 768px)');
+    const onChange = (e: MediaQueryListEvent) => {
+      if (e.matches) setMobileOpen(false);
+    };
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -70,16 +80,22 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <nav aria-label="Primary navigation" className="hidden items-center gap-8 md:flex">
-          {NAV_LINKS.map((item) => (
-            <button
-              key={item.hash}
-              type="button"
-              onClick={() => handleNavClick(item.hash)}
-              className="cursor-pointer text-sm text-ink-secondary underline-offset-4 decoration-border-strong transition-colors hover:text-ink hover:underline"
-            >
-              {item.label}
-            </button>
-          ))}
+          {NAV_LINKS.map((item) => {
+            const isActive = item.hash === '#projects' && isProjectPage;
+            return (
+              <button
+                key={item.hash}
+                type="button"
+                onClick={() => handleNavClick(item.hash)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`cursor-pointer text-sm underline-offset-4 decoration-border-strong transition-colors hover:text-ink hover:underline ${
+                  isActive ? 'font-medium text-accent underline decoration-accent' : 'text-ink-secondary'
+                }`}
+              >
+                {item.label}
+              </button>
+            );
+          })}
           <a
             href={PROFILE.resumePath}
             download={PROFILE.resumeFilename}
