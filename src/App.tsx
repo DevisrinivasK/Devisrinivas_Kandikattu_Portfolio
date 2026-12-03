@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { ChatWidget } from './components/chatbot/ChatWidget';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -30,6 +31,7 @@ export function App() {
         </main>
 
         <Footer />
+        <ChatWidget />
       </div>
     </BrowserRouter>
   );

@@ -36,14 +36,14 @@ function BankingEntry({ project }: { project: ProjectCaseStudy }) {
             </p>
           </div>
 
-          <dl className="grid grid-cols-2 gap-4 border-y border-border py-4 sm:grid-cols-4">
-            {project.metrics.map((metric) => (
-              <div key={metric.label}>
-                <dt className="text-[11px] text-ink-muted">{metric.label}</dt>
-                <dd className="mt-0.5 font-mono text-sm font-medium text-ink">{metric.value}</dd>
-              </div>
+          <ul className="space-y-2 text-sm leading-relaxed text-ink-secondary">
+            {project.homepageHighlights.map((item) => (
+              <li key={item} className="flex gap-2.5">
+                <span className="text-ink-muted" aria-hidden="true">—</span>
+                <span>{item}</span>
+              </li>
             ))}
-          </dl>
+          </ul>
 
           <TechLine technologies={project.technologies} />
 
@@ -52,7 +52,7 @@ function BankingEntry({ project }: { project: ProjectCaseStudy }) {
               to={`/projects/${project.slug}`}
               className="group inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-accent-hover"
             >
-              <span>Read Case Study</span>
+              <span>Explore Case Study</span>
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                 aria-hidden="true"
@@ -107,18 +107,12 @@ function ProposalEntry({ project }: { project: ProjectCaseStudy }) {
           </div>
 
           <ul className="space-y-2 text-sm leading-relaxed text-ink-secondary">
-            <li className="flex gap-2.5">
-              <span className="text-ink-muted" aria-hidden="true">—</span>
-              <span>Sole developer from document ingestion through end-to-end validation.</span>
-            </li>
-            <li className="flex gap-2.5">
-              <span className="text-ink-muted" aria-hidden="true">—</span>
-              <span>Classified proposals across 10 categories via Groq LLMs and FastAPI REST APIs.</span>
-            </li>
-            <li className="flex gap-2.5">
-              <span className="text-ink-muted" aria-hidden="true">—</span>
-              <span>Presented gap and risk analysis exploration to an SVP and Principal Solution Architect.</span>
-            </li>
+            {project.homepageHighlights.map((item) => (
+              <li key={item} className="flex gap-2.5">
+                <span className="text-ink-muted" aria-hidden="true">—</span>
+                <span>{item}</span>
+              </li>
+            ))}
           </ul>
 
           <TechLine technologies={project.technologies} />
@@ -128,7 +122,7 @@ function ProposalEntry({ project }: { project: ProjectCaseStudy }) {
               to={`/projects/${project.slug}`}
               className="group inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-accent-hover"
             >
-              <span>Read Case Study</span>
+              <span>Explore Case Study</span>
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                 aria-hidden="true"
@@ -222,11 +216,11 @@ export function ProjectsSection() {
               id="projects-heading"
               className="mt-2 font-serif text-3xl font-normal tracking-tight text-ink sm:text-[2.25rem]"
             >
-              Projects &amp; Proofs of Concept
+              Projects &amp; Case Studies
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-ink-muted">
-            Built around grounded retrieval, structured extraction, and transparent separation of validated systems from active explorations.
+            Concise summaries below—open any case study for the full architecture, workflow stages, and engineering decisions.
           </p>
         </div>
 

@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Hero } from '../components/sections/Hero';
 import { About } from '../components/sections/About';
+import { EngineeringPhilosophy } from '../components/sections/EngineeringPhilosophy';
 import { ProjectsSection } from '../components/sections/ProjectsSection';
 import { Expertise } from '../components/sections/Expertise';
 import { Experience } from '../components/sections/Experience';
@@ -29,6 +30,7 @@ export function HomePage() {
     <>
       <Hero />
       <About />
+      <EngineeringPhilosophy />
       <ProjectsSection />
       <Expertise />
       <Experience />

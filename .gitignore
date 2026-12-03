@@ -13,3 +13,4 @@ dist-ssr/
 Thumbs.db
 desktop.ini
 *.log
+.tmp-*.mjs
