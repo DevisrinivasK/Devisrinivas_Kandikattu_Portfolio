@@ -16,6 +16,7 @@ export interface EvaluationCase {
   history?: ConversationTurn[];
   expectedSources: string[];
   mustContainAny?: string[];
+  mustContainAll?: string[];
   mustNotHallucinate?: string[];
   expectRefusal?: boolean;
   expectWipDistinction?: boolean;
@@ -240,7 +241,7 @@ export const EVALUATION_DATASET: EvaluationCase[] = [
     category: 'project',
     query: 'Explain the four agents in his Agentic RAG project.',
     expectedSources: ['Agentic RAG Banking System'],
-    mustContainAny: ['Retrieval Planner', 'Multi-Source Retrieval', 'Evidence Aggregator', 'Response Agent'],
+    mustContainAll: ['Retrieval Planner', 'Multi-Source Retrieval', 'Evidence Aggregator', 'Response Agent'],
   },
   {
     id: 'eval-29',

@@ -121,8 +121,10 @@ async function main() {
       : testCase.expectedSources.some((exp) => sourcesReturned.includes(exp));
 
     const mustContainOk =
-      !testCase.mustContainAny ||
-      testCase.mustContainAny.some((kw) => answer.toLowerCase().includes(kw.toLowerCase()));
+      (!testCase.mustContainAny ||
+        testCase.mustContainAny.some((kw) => answer.toLowerCase().includes(kw.toLowerCase()))) &&
+      (!testCase.mustContainAll ||
+        testCase.mustContainAll.every((kw) => answer.toLowerCase().includes(kw.toLowerCase())));
 
     const noHallucinationOk =
       !testCase.mustNotHallucinate ||

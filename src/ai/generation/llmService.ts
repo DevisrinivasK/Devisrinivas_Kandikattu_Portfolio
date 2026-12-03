@@ -302,6 +302,7 @@ export function synthesizeGroundedAnswer(
   // Rank individual points across top retrieved chunks by original query token overlap + chunk score
   const rawQueryTokens = new Set(tokenize(query));
   const qTokens = new Set(tokenize(retrieval.effectiveQuery));
+  const asksMultiItemList = /\b(four|4|eight|8|all|agents?|stages?|questions?)\b/i.test(query);
   const scoredLines: Array<{ text: string; score: number; status?: string; section: string }> = [];
   const seen = new Set<string>();
 
@@ -318,7 +319,9 @@ export function synthesizeGroundedAnswer(
         if (rawQueryTokens.has(t)) rawOverlap += 1;
         else if (qTokens.has(t)) ctxOverlap += 1;
       }
-      const lineScore = r.combinedScore + rawOverlap * 0.28 + ctxOverlap * 0.08;
+      const structuredBonus =
+        asksMultiItemList && /^\*\*(1\.|2\.|3\.|4\.|Stage \d|Question \d)/i.test(pt) ? 0.35 : 0;
+      const lineScore = r.combinedScore + rawOverlap * 0.28 + ctxOverlap * 0.08 + structuredBonus;
       scoredLines.push({
         text: pt,
         score: lineScore,
@@ -335,8 +338,8 @@ export function synthesizeGroundedAnswer(
     (r) => r.chunk.metadata.status === 'ongoing_exploration',
   );
 
-  // Pick concise, cohesive points (preserving order among top relevant lines)
-  const topLines = scoredLines.slice(0, 5);
+  const maxLines = asksMultiItemList ? 8 : 5;
+  const topLines = scoredLines.slice(0, maxLines);
   const lead = primaryChunk.metadata.projectName
     ? `Regarding **${primaryChunk.metadata.projectName}**${
         primaryChunk.metadata.status === 'ongoing_exploration'

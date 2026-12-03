@@ -28,7 +28,9 @@ export function ChatWidget() {
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
         aria-label={open ? "Close Ask Devi's AI Assistant" : "Open Ask Devi's AI Assistant"}
-        className="fixed right-4 bottom-4 z-50 inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xs border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-canvas shadow-md transition-colors hover:bg-accent-hover sm:right-6 sm:bottom-6"
+        className={`fixed right-4 bottom-4 z-50 min-h-[44px] cursor-pointer items-center gap-2 rounded-xs border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-canvas shadow-md transition-colors hover:bg-accent-hover sm:right-6 sm:bottom-6 ${
+          open ? 'hidden sm:inline-flex' : 'inline-flex'
+        }`}
       >
         {open ? (
           <>
